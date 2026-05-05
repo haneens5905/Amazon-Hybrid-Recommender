@@ -1,0 +1,16 @@
+# Dataset - too large for GitHub, download from Kaggle
+Reviews.csv
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
