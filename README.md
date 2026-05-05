@@ -40,7 +40,7 @@ Amazon-Hybrid-Recommender/
 This project uses the **Amazon Fine Food Reviews** dataset (568,454 reviews spanning 1999–2012).
 
 Download `Reviews.csv` from Kaggle and place it in the root folder before running:
- https://www.kaggle.com/datasets/snap/amazon-fine-food-reviews
+https://www.kaggle.com/datasets/snap/amazon-fine-food-reviews
 
 The dataset includes the following fields:
 
