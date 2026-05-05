@@ -5,7 +5,7 @@
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" alt="scikit-learn" />
   <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas" />
-  <img src="https://img.shields.io/badge/mlxtend-00BFFF?style=flat-square&logo=python&logoColor=white" alt="mlxtend" />
+  <img src="https://img.shields.io/badge/mlxtend%20%28FP--Growth%29-00BFFF?style=flat-square&logo=python&logoColor=white" alt="mlxtend" />
 </p>
 
 A hybrid recommendation engine that combines Association Rule Mining (Apriori) with TF-IDF Content-Based Filtering, applied to the Amazon Fine Food Reviews dataset. The system recommends products based on both user co-purchase behavior and product content similarity.
